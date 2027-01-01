@@ -2,6 +2,14 @@
 
 Generate PNG images from text with Stable Diffusion XL. Choose a Colab GPU or hosted inference.
 
+## Sample Outputs
+
+| White tiger in a snowy forest | Hyderabad after dark |
+| :---: | :---: |
+| ![White tiger walking through sunlit snow](samples/white-tiger.webp) | ![Charminar-inspired tower above a neon-lit street](samples/hyderabad.webp) |
+
+Both images were generated in Colab with SDXL at 1024 × 1024, using 30 denoising steps and a guidance scale of 7.5.
+
 ## Interactive Google Colab notebook
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/22H51A6675/text-to-image-generation-with-stable-diffusion/blob/main/notebooks/SDXL.ipynb)
