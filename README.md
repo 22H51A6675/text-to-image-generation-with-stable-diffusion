@@ -1,6 +1,20 @@
 # Text to Image Generation with Stable Diffusion
 
-Turn a text prompt into a PNG using Stable Diffusion XL through Hugging Face hosted inference. Choose a Streamlit web interface or a Tkinter desktop window. Both use the same Python client in `generator.py`.
+Generate PNG images from text with Stable Diffusion XL. Choose a Colab GPU or hosted inference.
+
+## Interactive Google Colab notebook
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/22H51A6675/text-to-image-generation-with-stable-diffusion/blob/main/notebooks/SDXL.ipynb)
+
+1. Select a GPU runtime (tested with a Tesla T4) and run all cells in order.
+2. Try the white tiger prompt or enter your own. Adjust the negative prompt, steps, guidance and square resolution (512, 768 or 1024).
+3. Click **Generate Image** and then **Download Image** before generating another image or disconnecting.
+
+The [notebook](notebooks/SDXL.ipynb) downloads model weights to the runtime and runs inference there. It needs no hosted inference credits. GPU availability varies. The first download is several GB.
+
+## Hosted inference apps
+
+Streamlit and Tkinter use the same Hugging Face client in `generator.py`. They require an inference token and available provider credits.
 
 ## Windows setup
 
